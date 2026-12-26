@@ -4,7 +4,13 @@ Dự án cuối kỳ môn Xử lý ngôn ngữ tự nhiên, UEH. Đề tài 5, N
 
 Nhóm phân tích 20.357 đánh giá trên Google Play của 5 ứng dụng: ACB, Agribank, MB, Techcombank, Vietcombank. Dữ liệu từ 07/12/2025 đến 07/12/2026.
 
-## Chạy dashboard
+## Xem dashboard
+
+**https://nlp-nhom7-ngan-hang-so.streamlit.app**
+
+Bấm link là xem được, không cần cài gì. Nếu trang báo ứng dụng đang ngủ thì bấm nút đánh thức rồi chờ một chút.
+
+## Chạy dashboard trên máy
 
 Cần Python 3.13. Tải repo về (**Code > Download ZIP**), giải nén, mở Terminal tại thư mục có file `app.py` rồi chạy:
 
