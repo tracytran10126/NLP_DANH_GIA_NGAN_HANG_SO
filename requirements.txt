@@ -1,0 +1,9 @@
+streamlit>=1.68
+plotly>=6
+pandas
+openpyxl
+# chỉ cần khi muốn thử câu mới bằng Qwen3 (trang "Trích ý kiến"):
+# torch
+# transformers
+# peft
+# accelerate
