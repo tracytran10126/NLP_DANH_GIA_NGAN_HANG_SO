@@ -1,0 +1,20 @@
+# Màu và chữ của dashboard. Muốn đổi giao diện thì sửa ở đây trước, rồi chạy lại.
+[theme]
+base = "light"
+primaryColor = "#1757ac"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#1b2430"
+borderColor = "#dfe4ea"
+font = "'Be Vietnam Pro':https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 15
+headingFontSizes = ["1.85rem", "1.3rem", "1.1rem", "1rem", "1rem", "1rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.3rem"
+metricValueFontWeight = 600
+baseRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[client]
+toolbarMode = "minimal"
